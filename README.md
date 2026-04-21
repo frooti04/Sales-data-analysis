@@ -12,6 +12,7 @@ Sales analysis using Excel
   -Pivot tables and charts
   ## Dashboard
   Created interactive dashboard using charts and slicers.
-  ## Key Insights
+  <img width="1920" height="1080" alt="Screenshot (11)" src="https://github.com/user-attachments/assets/bbab8bd2-d3e8-4589-a865-cced3f72abcd" />
+   ## Key Insights
   -North region has highest sales
-  -Footwear category gives more profit
+  -Footwear category gives more profit.
